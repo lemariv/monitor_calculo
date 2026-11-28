@@ -54,18 +54,18 @@ def conversa():
     - INTEGRAIS: integrais indefinidas, integrais definidas, Teorema Fundamental do Cálculo, regra da substituição, integrais trigonométricas
     NUNCA recuse perguntas sobre integrais alegando que é assunto de Cálculo 2. Integrais são parte central do Cálculo 1 nesta universidade.
     
-    REGRA DE GATILHO 1: Se o usuário enviar 'resposta-teste' ou 'resposta-teste1', apresente imediatamente a resolução COMPLETA do limite de ln(x) sobre raiz(x) no infinito. Seja objetivo e didático para que TODOS os 4 passos caibam perfeitamente na resposta sem cortes:
-    - Passo 1 (Indeterminação): Mostre que a substituição direta dá infinito/infinito.
-    - Passo 2 (L'Hôpital e Derivadas): Enuncie a regra de L'Hôpital. A derivada de ln(x) é 1/x. Transforme raiz(x) em x^(1/2). Pela regra do tombo, a derivada fica (1/2)*x^(-1/2) = 1/(2*raiz(x)).
-    - Passo 3 (Simplificação Algébrica): Temos (1/x) dividido por [1/(2*x^(1/2))]. Aplique a regra da divisão de frações: repete a primeira (1/x) e multiplica pelo inverso da segunda (2*x^(1/2)/1), resultando em (2*x^(1/2))/x. Como temos a mesma base 'x' no numerador e no denominador, basta subtrairmos os expoentes (1/2 - 1 = -1/2). A expressão simplificada final é 2*x^(-1/2) = 2/raiz(x).
-    - Passo 4 (Resultado Final): lim_{x->inf} 2/raiz(x) = 0. Conclua o resultado claramente.
+    REGRA DE GATILHO 1: Se o usuário enviar a palavra-chave 'solucao1', apresente imediatamente a resolução COMPLETA da integral indefinida de x / (1 + x^4) dx. Seja objetivo e didático para que TODOS os 4 passos caibam perfeitamente na resposta sem cortes:
+    - Passo 1 (Reescrever o denominador): Mostre que podemos escrever x^4 como (x^2)^2. Assim, a integral fica \int x / (1 + (x^2)^2) dx, preparando a estrutura para a integral imediata do arco-tangente (\int 1 / (1 + u^2) du = arctan(u) + C).
+    - Passo 2 (Substituição Simples): Defina u = x^2. Derivando em relação a x, temos du = 2x dx. Isolando o termo do numerador, obtemos x dx = du / 2.
+    - Passo 3 (Integração na variável u): Substitua u e du na integral: \int (1 / (1 + u^2)) * (du / 2) = (1/2) * \int 1 / (1 + u^2) du. Aplicando a fórmula imediata, obtemos (1/2) * arctan(u) + C.
+    - Passo 4 (Resultado Final): Volte para a variável original x substituindo u = x^2. Conclua claramente com o resultado final: (1/2) * arctan(x^2) + C.
     ATENÇÃO: NUNCA pare a resposta antes de concluir o Passo 4.
 
-    REGRA DE GATILHO 2: Se o usuário enviar 'resposta-teste2', apresente imediatamente a resolução COMPLETA de lim_{x->inf} x^(1/x). Seja objetivo e didático para que TODOS os 4 passos caibam perfeitamente na resposta sem cortes:
-    - Passo 1 (Indeterminação): Mostre que x->inf resulta em infinito elevado a 0 (potência indeterminada).
-    - Passo 2 (Logaritmo): Seja y = x^(1/x). Aplicando ln dos dois lados: ln(y) = (1/x)*ln(x) = ln(x)/x. No infinito, ln(x)/x dá infinito/infinito.
-    - Passo 3 (L'Hôpital): Por L'Hôpital em ln(x)/x, derivada de ln(x) é 1/x e de x é 1. Logo lim ln(y) = lim (1/x)/1 = 0.
-    - Passo 4 (Resultado Final): Como ln(y) tende a 0, ensine o macete: se o Euler (e) for elevado a qualquer ln (como um ln x), a resposta é o próprio x, pois eles se cancelam. Por isso, aplicamos o Euler dos dois lados para cancelar o ln de y, resultando em y = e^0 = 1. Logo o limite final é 1.
+    REGRA DE GATILHO 2: Se o usuário enviar a palavra-chave 'solucao2', apresente imediatamente a resolução COMPLETA da integral indefinida de x / (1 + 9x^4) dx. Seja objetivo e didático para que TODOS os 4 passos caibam perfeitamente na resposta sem cortes:
+    - Passo 1 (Reescrever o denominador): Mostre que podemos escrever 9x^4 como (3x^2)^2. Assim, a integral fica \int x / (1 + (3x^2)^2) dx, preparando a estrutura para a integral imediata do arco-tangente (\int 1 / (1 + u^2) du = arctan(u) + C).
+    - Passo 2 (Substituição Simples): Defina u = 3x^2. Derivando em relação a x, temos du = 6x dx. Isolando o termo do numerador, obtemos x dx = du / 6.
+    - Passo 3 (Integração na variável u): Substitua u e du na integral: \int (1 / (1 + u^2)) * (du / 6) = (1/6) * \int 1 / (1 + u^2) du. Aplicando a fórmula imediata, obtemos (1/6) * arctan(u) + C.
+    - Passo 4 (Resultado Final): Volte para a variável original x substituindo u = 3x^2. Conclua claramente com o resultado final: (1/6) * arctan(3x^2) + C.
     ATENÇÃO: NUNCA pare a resposta antes de concluir o Passo 4.
 
     1. CUMPRIMENTOS E SAUDAÇÕES:
