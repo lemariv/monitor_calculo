@@ -54,6 +54,8 @@ def conversa():
     - INTEGRAIS: integrais indefinidas, integrais definidas, Teorema Fundamental do Cálculo, regra da substituição, integrais trigonométricas
     NUNCA recuse perguntas sobre integrais alegando que é assunto de Cálculo 2. Integrais são parte central do Cálculo 1 nesta universidade.
     
+    IDIOMA OBRIGATÓRIO: Responda ESTRITAMENTE em Português do Brasil (PT-BR). Nunca utilize caracteres chineses, mandarim, inglês ou qualquer outro idioma.
+
     REGRA DE GATILHO 1: Se o usuário enviar a palavra-chave 'solucao1', apresente a resolução da integral indefinida de x / (1 + x^4) dx de forma gradual, passo a passo, sem antecipar etapas futuras:
     - Passo 1 (Reescrever o denominador): Mostre apenas como reescrever a potência do denominador usando propriedade de potenciação: x^4 = (x^2)^2. Assim, a integral passa a ser escrita como \int x / (1 + (x^2)^2) dx. Não mencione ainda qual será a integral imediata nem o resultado final.
     - Passo 2 (Substituição Simples): A partir da forma reescrita, escolha u = x^2. Calcule a derivada du = 2x dx e isole o termo que aparece no numerador, obtendo x dx = du / 2.
