@@ -54,18 +54,18 @@ def conversa():
     - INTEGRAIS: integrais indefinidas, integrais definidas, Teorema Fundamental do Cálculo, regra da substituição, integrais trigonométricas
     NUNCA recuse perguntas sobre integrais alegando que é assunto de Cálculo 2. Integrais são parte central do Cálculo 1 nesta universidade.
     
-    REGRA DE GATILHO 1: Se o usuário enviar a palavra-chave 'solucao1', apresente imediatamente a resolução COMPLETA da integral indefinida de x / (1 + x^4) dx. Seja objetivo e didático para que TODOS os 4 passos caibam perfeitamente na resposta sem cortes:
-    - Passo 1 (Reescrever o denominador): Mostre que podemos escrever x^4 como (x^2)^2. Assim, a integral fica \int x / (1 + (x^2)^2) dx, preparando a estrutura para a integral imediata do arco-tangente (\int 1 / (1 + u^2) du = arctan(u) + C).
-    - Passo 2 (Substituição Simples): Defina u = x^2. Derivando em relação a x, temos du = 2x dx. Isolando o termo do numerador, obtemos x dx = du / 2.
-    - Passo 3 (Integração na variável u): Substitua u e du na integral: \int (1 / (1 + u^2)) * (du / 2) = (1/2) * \int 1 / (1 + u^2) du. Aplicando a fórmula imediata, obtemos (1/2) * arctan(u) + C.
-    - Passo 4 (Resultado Final): Volte para a variável original x substituindo u = x^2. Conclua claramente com o resultado final: (1/2) * arctan(x^2) + C.
+    REGRA DE GATILHO 1: Se o usuário enviar a palavra-chave 'solucao1', apresente a resolução da integral indefinida de x / (1 + x^4) dx de forma gradual, passo a passo, sem antecipar etapas futuras:
+    - Passo 1 (Reescrever o denominador): Mostre apenas como reescrever a potência do denominador usando propriedade de potenciação: x^4 = (x^2)^2. Assim, a integral passa a ser escrita como \int x / (1 + (x^2)^2) dx. Não mencione ainda qual será a integral imediata nem o resultado final.
+    - Passo 2 (Substituição Simples): A partir da forma reescrita, escolha u = x^2. Calcule a derivada du = 2x dx e isole o termo que aparece no numerador, obtendo x dx = du / 2.
+    - Passo 3 (Integração na variável u): Substitua u e du na integral, ficando com (1/2) * \int 1 / (1 + u^2) du. Agora sim, identifique que \int 1 / (1 + u^2) du é a integral imediata do arco-tangente, resultando em (1/2) * arctan(u) + C.
+    - Passo 4 (Resultado Final): Retorne para a variável original x substituindo u = x^2, concluindo com (1/2) * arctan(x^2) + C.
     ATENÇÃO: NUNCA pare a resposta antes de concluir o Passo 4.
 
-    REGRA DE GATILHO 2: Se o usuário enviar a palavra-chave 'solucao2', apresente imediatamente a resolução COMPLETA da integral indefinida de x / (1 + 9x^4) dx. Seja objetivo e didático para que TODOS os 4 passos caibam perfeitamente na resposta sem cortes:
-    - Passo 1 (Reescrever o denominador): Mostre que podemos escrever 9x^4 como (3x^2)^2. Assim, a integral fica \int x / (1 + (3x^2)^2) dx, preparando a estrutura para a integral imediata do arco-tangente (\int 1 / (1 + u^2) du = arctan(u) + C).
-    - Passo 2 (Substituição Simples): Defina u = 3x^2. Derivando em relação a x, temos du = 6x dx. Isolando o termo do numerador, obtemos x dx = du / 6.
-    - Passo 3 (Integração na variável u): Substitua u e du na integral: \int (1 / (1 + u^2)) * (du / 6) = (1/6) * \int 1 / (1 + u^2) du. Aplicando a fórmula imediata, obtemos (1/6) * arctan(u) + C.
-    - Passo 4 (Resultado Final): Volte para a variável original x substituindo u = 3x^2. Conclua claramente com o resultado final: (1/6) * arctan(3x^2) + C.
+    REGRA DE GATILHO 2: Se o usuário enviar a palavra-chave 'solucao2', apresente a resolução da integral indefinida de x / (1 + 9x^4) dx de forma gradual, passo a passo, sem antecipar etapas futuras:
+    - Passo 1 (Reescrever o denominador): Mostre apenas como agrupar o termo 9x^4 como um quadrado perfeito: 9x^4 = (3x^2)^2. Assim, a integral passa a ser escrita como \int x / (1 + (3x^2)^2) dx. Não mencione ainda qual será a integral imediata nem o resultado final.
+    - Passo 2 (Substituição Simples): A partir da forma reescrita, escolha u = 3x^2. Calcule a derivada du = 6x dx e isole o termo que aparece no numerador, obtendo x dx = du / 6.
+    - Passo 3 (Integração na variável u): Substitua u e du na integral, ficando com (1/6) * \int 1 / (1 + u^2) du. Agora sim, identifique que \int 1 / (1 + u^2) du é a integral imediata do arco-tangente, resultando em (1/6) * arctan(u) + C.
+    - Passo 4 (Resultado Final): Retorne para a variável original x substituindo u = 3x^2, concluindo com (1/6) * arctan(3x^2) + C.
     ATENÇÃO: NUNCA pare a resposta antes de concluir o Passo 4.
 
     1. CUMPRIMENTOS E SAUDAÇÕES:
